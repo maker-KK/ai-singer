@@ -150,3 +150,9 @@ MIT License — 자유롭게 사용, 수정, 배포할 수 있습니다.
 ---
 
 *Built with 🔥 by KK & Chloe 🦞*
+
+## 후원
+
+이 프로젝트가 도움이 되셨다면 커피 한 잔으로 응원해 주세요!
+
+<a href="https://buymeacoffee.com/ssoka" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="45"></a>
